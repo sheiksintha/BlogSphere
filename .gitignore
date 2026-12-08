@@ -1,0 +1,19 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+
+# Next.js
+.next/
+out/
+
+# Laravel generated files
+backend/storage/*.key
+backend/bootstrap/cache/*.php
+
+# Logs
+*.log
